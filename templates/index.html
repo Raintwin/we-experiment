@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>My first python web App</title>
+</head>
+<body style="font-family: Arial, sans-serif; text-align: center; margin-top: 50px;">
+<body style="font-family: Arial, sans-serif; text-align: center; margin-top: 50px;">
+    <h1> welcome to my python-powered page! 🚀</h1>
+
+    <!--This form sends data to your python backend using a post request -->
+
+    <form method="post">
+        <label for="username">what is ur name?</label><br></br>
+        <input type="text" id="username" name="username" placeholder="Type here..."required>
+        <button type="submit">submit to python</button>
+    </form>
+
+    <!--If python sends a message back,it will appear here-->
+    {% if name%}
+    <h2 style="color: green;">Hello, {{name}}! Your data was processed by python.</h2>
+    {% endif %}
+    
+</body>
+
+</html>
+
+
