@@ -9,7 +9,7 @@ def home():
     if request.method == "POST":
         # Catch the data typed into the HTML form
         raw_user = request.form.get("username", "")
-        user_name = raw_name.strip() or none
+        user_name = raw_user.strip() or None
         
         # You could run any Python logic here! (Like your calculator math)
         print(f"Python received this name from the browser: {user_name}")
